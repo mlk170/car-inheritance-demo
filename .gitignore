@@ -1,0 +1,18 @@
+# Build outputs
+build/
+*.exe
+*.out
+*.o
+*.obj
+car_demo
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Editor
+.vscode/
+*.suo
+*.user
